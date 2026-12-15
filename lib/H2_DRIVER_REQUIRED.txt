@@ -1,0 +1,1 @@
+Поместите сюда h2-2.3.232.jar (H2 Database Engine, JDBC driver). В среде подготовки архива не было доступа к Maven Central, поэтому бинарный драйвер не включён. Ссылку и координаты смотрите в readme.md и doc/lab6/sql-plan.md.
